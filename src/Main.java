@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class Main {
@@ -8,11 +9,12 @@ public class Main {
 
         System.out.println("¡Hola mundo desde GitHub Codespaces! 👋");
 
-        while (numero != 5) {
-            System.out.println("ingresa una numero: ");
-         numero = sc.nextInt();
+        while (numero != 3) {
+            System.out.println("ingresa un numero (ingresa 3 para salir): ");
+            numero = sc.nextInt();
         }
 
+        System.out.println("Se ingresó 3 — programa finalizado.");
         sc.close();
     }
 }
